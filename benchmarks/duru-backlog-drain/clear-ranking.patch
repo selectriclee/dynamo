@@ -1,0 +1,12 @@
+diff --git a/lib/router/plugins/builtin/src/duru/request_classifier.rs b/lib/router/plugins/builtin/src/duru/request_classifier.rs
+index 77b816f44b..8c21fab79b 100644
+--- a/lib/router/plugins/builtin/src/duru/request_classifier.rs
++++ b/lib/router/plugins/builtin/src/duru/request_classifier.rs
+@@ -412,6 +412,7 @@ impl DispatchGate for DuruGate {
+             inner.invalidate_gate_cache();
+         }
+         let config = &self.inner.config;
++        inner.ranking = None;
+         let ranking = inner
+             .ranking
+             .take()
